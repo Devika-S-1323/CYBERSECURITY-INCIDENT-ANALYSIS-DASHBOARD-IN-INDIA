@@ -36,4 +36,3 @@ This project is a **Power BI dashboard** that analyzes cybersecurity incidents a
 **Devika S**
 BCA (Hons.) Cyber Security & Digital Forensics Student
 
-Feel free to explore the dashboard and gain insights into cybersecurity trends and financial impacts across India.
